@@ -1,5 +1,3 @@
-"use client";
-
 import { type ReactNode } from "react";
 
 import { hasAnyRole, hasMinimumRole, type Role } from "@/lib/auth";

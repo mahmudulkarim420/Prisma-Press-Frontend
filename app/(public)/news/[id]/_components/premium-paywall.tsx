@@ -1,5 +1,3 @@
-"use client";
-
 import Link from "next/link";
 import { Crown, Lock, Sparkles, Check } from "lucide-react";
 
